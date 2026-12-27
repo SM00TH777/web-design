@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <script>
+        let calculator = {
+            a: 20,
+            b: 10,
+            add: function() { return this.a + this.b; },
+            sub: function() { return this.a - this.b; }
+        };
+        document.write("Addition: " + calculator.add() + "<br>");
+        document.write("Subtraction: " + calculator.sub());
+    </script>
+</body>
+</html>

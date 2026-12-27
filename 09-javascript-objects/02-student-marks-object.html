@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <script>
+        let student = {
+            name: "Soham",
+            m1: 85,
+            m2: 90,
+            m3: 80,
+            calculate: function() {
+                let total = this.m1 + this.m2 + this.m3;
+                let percentage = (total / 300) * 100;
+                document.write("Name: " + this.name + "<br>");
+                document.write("Total: " + total + "<br>");
+                document.write("Percentage: " + percentage.toFixed(2) + "%");
+            }
+        };
+        student.calculate();
+    </script>
+</body>
+</html>
